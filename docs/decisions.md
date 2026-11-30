@@ -1,6 +1,6 @@
 # Modeling decisions
 
-Decisions for the late-delivery model of the Olist dataset. Each entry follows the form: decision, reason, impact. Every entry is committed before the results it governs, so the commit history shows the order. Premises that cannot be verified with the data are marked as **assumption**.
+Decisions for the late-delivery model of the Olist dataset. Each entry follows the form: decision, reason, impact. Every entry is committed before the results it governs, so the commit history shows the order, except as stated in D7 (decided after the D5 validation results) and D9 (written after the test; governs no metric). Premises that cannot be verified with the data are marked as **assumption**.
 
 Decisions of the upstream analysis are cited as P1-D1 to P1-D26 and refer to [`docs/decisions.md` of `olist-logistics-analysis`, tag `v1.0`](https://github.com/pedroleite-code/olist-logistics-analysis/blob/v1.0/docs/decisions.md).
 
@@ -37,7 +37,7 @@ Last updated: 2026-11-30
   | `customer_state` | category | customer state |
   | `seller_state` | category | seller state of the main item |
   | `category` | category | product category of the main item (`unknown` kept as a category, P1-D6) |
-| `purchase_weekday` | category | day of the week of `purchase_ts` (Monday to Sunday) |
+  | `purchase_weekday` | category | day of the week of `purchase_ts` (Monday to Sunday) |
   | `n_items` | integer | number of item rows |
   | `n_sellers` | integer | number of distinct sellers |
   | `total_price` | float | sum of `price` |

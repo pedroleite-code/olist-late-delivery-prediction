@@ -100,7 +100,7 @@ D7 was decided after the validation results of the D5 settings were seen; the se
 
 - Notebook 01 checks the three input hashes, recounts 14 control totals against the upstream decisions (14 PASS) and checks the feature table against 11 expected values (11 PASS), with expected values written before each check.
 - Notebook 02 asserts the set sizes of D4 and D7 before fitting, and the size of the risk file before writing it.
-- Both notebooks run top to bottom after a kernel restart, with sequential execution counts.
+- Both notebooks have sequential execution counts and no error outputs after Restart and Run All.
 
 **Use of AI assistance.** The work was done with an AI assistant guided by instruction files: `.claude/agents/code-reviewer.md` in this repository (leakage, temporal split, rare-class metrics, repository hygiene) and the `readme-writer` file of the [upstream repository](https://github.com/pedroleite-code/olist-logistics-analysis/tree/v1.0/.claude/agents), used for this README. The author ran every notebook and made every commit.
 
