@@ -1,0 +1,16 @@
+# Python virtual environment
+.venv/
+
+# Data: raw input and processed files are not versioned (see docs/decisions.md)
+data/raw/
+data/processed/*.csv
+
+# Jupyter and Python caches
+.ipynb_checkpoints/
+__pycache__/
+
+# Secrets (no credentials are expected in this project)
+.env
+
+# Office temporary files
+~$*
