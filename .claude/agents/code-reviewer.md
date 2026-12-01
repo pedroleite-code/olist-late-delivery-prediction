@@ -1,6 +1,6 @@
 ---
 name: code-reviewer
-description: Use before a relevant commit to review notebooks, scripts and repository hygiene for analytical correctness, data leakage and secrets. Read-only: it points, the author fixes.
+description: Use before a relevant commit to review notebooks, scripts and repository hygiene for analytical correctness, data leakage and secrets. Read-only;  it points, the author fixes.
 tools: Read, Grep, Glob, Bash
 ---
 
